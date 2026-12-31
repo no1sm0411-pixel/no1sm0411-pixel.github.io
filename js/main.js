@@ -49,13 +49,41 @@
     });
   }
 
+  // ----- YouTube click-to-play facade (zero iframes until click) -----
+  var ytCards = document.querySelectorAll('.yt-card');
+  Array.prototype.forEach.call(ytCards, function (card) {
+    var btn = card.querySelector('.yt-thumb');
+    if (!btn) return;
+    btn.addEventListener('click', function () {
+      if (card.classList.contains('is-playing')) return;
+      var id = card.getAttribute('data-video-id');
+      if (!id) return;
+      var title = card.getAttribute('data-title') || '유튜브 작업 영상';
+
+      var iframe = document.createElement('iframe');
+      iframe.className = 'yt-iframe';
+      iframe.src = 'https://www.youtube-nocookie.com/embed/' + encodeURIComponent(id) +
+        '?autoplay=1&rel=0&modestbranding=1&playsinline=1';
+      iframe.title = title;
+      iframe.setAttribute('allow', 'accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share');
+      iframe.setAttribute('allowfullscreen', '');
+      iframe.setAttribute('loading', 'lazy');
+      iframe.setAttribute('referrerpolicy', 'strict-origin-when-cross-origin');
+
+      btn.innerHTML = '';
+      btn.appendChild(iframe);
+      card.classList.add('is-playing');
+      btn.setAttribute('aria-label', title + ' 재생 중');
+    });
+  });
+
   // ----- Gentle scroll reveal -----
   var reduce = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
   if (reduce || !('IntersectionObserver' in window)) return;
 
   var targets = document.querySelectorAll(
-    '.section-head, .service-card, .case-card, .store-figure, .store-copy, ' +
-    '.step-card, .contact-card, .shipping-cta'
+    '.section-head, .stat, .service-card, .case-card, .case-video, .yt-card, .store-figure, ' +
+    '.store-copy, .step-card, .contact-card, .faq-item, .cta-inner'
   );
   if (!targets.length) return;
 
