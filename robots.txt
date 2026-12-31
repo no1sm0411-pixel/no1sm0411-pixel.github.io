@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://no1sm0411-pixel.github.io/sitemap.xml
