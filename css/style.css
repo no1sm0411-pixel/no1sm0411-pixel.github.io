@@ -511,6 +511,23 @@ section[id], footer[id] { scroll-margin-top: calc(var(--header-h) + 12px); }
   box-shadow: var(--shadow-soft);
 }
 @media (min-width: 768px) { .case-card { padding: 30px; } }
+.case-card + .case-card { margin-top: 26px; }
+
+.case-head { margin-bottom: 18px; }
+.case-head .chip { margin-bottom: 8px; }
+.case-head h3 {
+  font-size: 1.22rem;
+  font-weight: 800;
+  letter-spacing: -0.03em;
+  line-height: 1.4;
+}
+.case-head p {
+  margin-top: 6px;
+  font-size: .94rem;
+  line-height: 1.72;
+  color: var(--ink-soft);
+}
+.case-single { max-width: 640px; margin-inline: auto; }
 
 .compare-grid {
   display: grid;

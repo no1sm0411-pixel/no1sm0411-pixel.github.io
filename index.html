@@ -42,7 +42,7 @@
   <link rel="preconnect" href="https://i.ytimg.com">
   <link rel="stylesheet" as="style" crossorigin href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
   <link rel="preload" as="image" href="assets/hero-photo.jpg" fetchpriority="high">
-  <link rel="stylesheet" href="css/style.css?v=4">
+  <link rel="stylesheet" href="css/style.css?v=5">
 
   <script type="application/ld+json">
   {
@@ -111,7 +111,7 @@
       {
         "@type": "Question",
         "name": "명품 가방 염색·복원도 가능한가요?",
-        "acceptedAnswer": { "@type": "Answer", "text": "네. 명품 가방·신발·지갑은 세탁뿐 아니라 염색·복원도 상담하실 수 있습니다. 지방시 블랙 가죽 가방 세탁·복원 전/후 사례를 이 페이지에서, 더 많은 사례는 네이버 블로그(방문 440만+, 이웃 12,000+)에서 확인하실 수 있습니다. 상태에 따라 방법이 달라지므로 사진으로 먼저 문의해 주세요." }
+        "acceptedAnswer": { "@type": "Answer", "text": "네. 명품 가방·신발·지갑은 세탁뿐 아니라 염색·복원도 상담하실 수 있습니다. 지방시 블랙 가죽 가방과 버버리 블랙 가방의 세탁·복원 사례를 이 페이지에서, 더 많은 사례는 네이버 블로그(방문 440만+, 이웃 12,000+)에서 확인하실 수 있습니다. 상태에 따라 방법이 달라지므로 사진으로 먼저 문의해 주세요." }
       },
       {
         "@type": "Question",
@@ -320,10 +320,16 @@
         <div class="section-head">
           <p class="eyebrow eyebrow-center"><span class="dot" aria-hidden="true"></span>BEFORE &amp; AFTER</p>
           <h2 id="cases-title">명품 가방 세탁·복원 전/후 사례</h2>
-          <p class="section-sub">지방시(GIVENCHY) 블랙 가죽 가방 — 명품 가방 염색·복원 전/후를 사진과 영상으로 확인해 보세요.</p>
+          <p class="section-sub">지방시(GIVENCHY) 블랙 가죽 가방, 버버리(BURBERRY) 블랙 가방 — 실제 세탁·복원 사례를 사진과 영상으로 확인해 보세요.</p>
         </div>
 
-        <div class="case-card">
+        <div class="case-card" id="case-givenchy">
+          <div class="case-head">
+            <span class="chip">CASE 01 · GIVENCHY</span>
+            <h3>지방시 블랙 가죽 가방 세탁·복원</h3>
+            <p>명품 가방 염색·복원 전/후를 사진과 영상으로 확인해 보세요.</p>
+          </div>
+
           <div class="compare-grid">
             <figure class="compare-item">
               <div class="compare-media">
@@ -367,6 +373,40 @@
             </a>
           </div>
         </div>
+
+        <article class="case-card" id="case-burberry" aria-labelledby="case-burberry-title">
+          <div class="case-head">
+            <span class="chip">CASE 02 · BURBERRY</span>
+            <h3 id="case-burberry-title">버버리 블랙 가방 세탁·케어</h3>
+            <p>주름·지퍼·가죽 끈·하단 오염 점검 후 깔끔하게 복원 완료 · 원본 무보정 실제 작업 기록</p>
+          </div>
+
+          <figure class="compare-item case-single">
+            <div class="compare-media">
+              <img src="assets/burberry-after.jpg" alt="명품 가방 세탁·케어 완료 후 — 버버리 블랙 가방 (AFTER)" width="960" height="720" loading="lazy">
+              <span class="compare-badge badge-after">AFTER</span>
+            </div>
+            <figcaption>세탁·케어 완료 후 — 원본 무보정</figcaption>
+          </figure>
+
+          <div class="case-video">
+            <figure class="shorts-card">
+              <video controls playsinline preload="metadata" poster="assets/burberry-shorts-poster.jpg" width="540" height="960" aria-label="버버리 블랙 가방 세탁·케어 실제 작업 세로 영상 (12초)">
+                <source src="assets/burberry-shorts-v4.mp4" type="video/mp4">
+                브라우저가 동영상을 지원하지 않습니다. <a href="assets/burberry-shorts-v4.mp4">영상 파일 보기</a>
+              </video>
+            </figure>
+            <div class="case-video-copy">
+              <span class="chip">SHORTS · 12초</span>
+              <h3>영상으로 보는 버버리 블랙 가방 세탁·케어</h3>
+              <p>주름·지퍼·가죽 끈·하단 오염을 점검한 뒤 깔끔하게 복원한 실제 작업 기록을 12초 세로 영상으로 확인해 보세요. 원본 무보정 영상입니다.</p>
+              <div class="case-video-actions">
+                <a class="btn btn-outline" href="#contact">사진으로 견적 문의</a>
+                <a class="btn btn-ghost" href="#videos">작업 영상 더 보기</a>
+              </div>
+            </div>
+          </div>
+        </article>
       </div>
     </section>
 
@@ -660,7 +700,7 @@
 
           <details class="faq-item">
             <summary>명품 가방 염색·복원도 가능한가요?</summary>
-            <p>네. 명품 가방·신발·지갑은 세탁뿐 아니라 염색·복원도 상담하실 수 있습니다. 지방시 블랙 가죽 가방 세탁·복원 전/후 사례를 이 페이지에서, 더 많은 사례는 네이버 블로그(방문 440만+, 이웃 12,000+)에서 확인하실 수 있습니다. 상태에 따라 방법이 달라지므로 사진으로 먼저 문의해 주세요.</p>
+            <p>네. 명품 가방·신발·지갑은 세탁뿐 아니라 염색·복원도 상담하실 수 있습니다. 지방시 블랙 가죽 가방과 버버리 블랙 가방의 세탁·복원 사례를 이 페이지에서, 더 많은 사례는 네이버 블로그(방문 440만+, 이웃 12,000+)에서 확인하실 수 있습니다. 상태에 따라 방법이 달라지므로 사진으로 먼저 문의해 주세요.</p>
           </details>
 
           <details class="faq-item">
@@ -765,6 +805,6 @@
     </a>
   </nav>
 
-  <script src="js/main.js?v=4" defer></script>
+  <script src="js/main.js?v=5" defer></script>
 </body>
 </html>
