@@ -1007,6 +1007,7 @@ section[id], footer[id] { scroll-margin-top: calc(var(--header-h) + 12px); }
 .shorts-card video {
   display: block;
   width: 100%;
+  height: auto;
   aspect-ratio: 9 / 16;
   border-radius: 18px;
   background: #000;
