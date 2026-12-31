@@ -1164,6 +1164,9 @@ section[id], footer[id] { scroll-margin-top: calc(var(--header-h) + 12px); }
 .btn-youtube:hover { background: #D90000; }
 .btn-youtube svg { fill: none; stroke: currentColor; }
 .btn-wrap { white-space: normal; text-align: center; }
+@media (max-width: 480px) {
+  .btn-youtube.btn-lg { font-size: .88rem; padding: .85rem 1.05rem; gap: 7px; }
+}
 
 /* ---------- FAQ ---------- */
 .faq-list {
