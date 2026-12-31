@@ -823,6 +823,7 @@ section[id], footer[id] { scroll-margin-top: calc(var(--header-h) + 12px); }
 }
 
 .contact-card-b2b {
+  position: relative;
   background: linear-gradient(165deg, #FFF7ED 0%, #FFFFFF 58%);
   border-color: var(--accent-line);
 }
@@ -1307,6 +1308,39 @@ section[id], footer[id] { scroll-margin-top: calc(var(--header-h) + 12px); }
 }
 .btn-dark-outline:hover { border-color: #fff; background: rgba(255, 255, 255, .08); }
 
+/* ---------- Mascot (감귤 스카프 옷걸이) ---------- */
+@keyframes mascot-float {
+  0%, 100% { transform: translateY(0) rotate(-3deg); }
+  50% { transform: translateY(-7px) rotate(2deg); }
+}
+.hero-mascot {
+  position: absolute;
+  top: -16px;
+  left: -14px;
+  z-index: 2;
+  width: clamp(112px, 14vw, 156px);
+  height: auto;
+  pointer-events: none;
+  filter: drop-shadow(0 12px 18px rgba(24, 24, 27, .18));
+  animation: mascot-float 5s ease-in-out infinite;
+  transform-origin: 50% 90%;
+}
+.contact-mascot {
+  position: absolute;
+  top: 14px;
+  right: 16px;
+  width: clamp(72px, 8vw, 96px);
+  height: auto;
+  pointer-events: none;
+  filter: drop-shadow(0 8px 14px rgba(24, 24, 27, .12));
+  animation: mascot-float 5.4s ease-in-out infinite;
+  transform-origin: 50% 90%;
+}
+@media (max-width: 520px) {
+  .contact-mascot { top: 12px; right: 12px; width: 64px; }
+  .contact-card-b2b h3 { padding-right: 72px; }
+}
+
 /* ---------- Scroll reveal (JS enhances) ---------- */
 html.js .reveal {
   opacity: 0;
@@ -1319,10 +1353,11 @@ html.js .reveal.is-in { opacity: 1; transform: none; }
   html { scroll-behavior: auto; }
   html.js .reveal { opacity: 1; transform: none; transition: none; }
   * { transition-duration: .01ms !important; animation-duration: .01ms !important; }
+  .hero-mascot, .contact-mascot { animation: none; }
 }
 
 /* ---------- Print ---------- */
 @media print {
-  .site-header, .mobile-bar, .btn svg { display: none !important; }
+  .site-header, .mobile-bar, .btn svg, .hero-mascot, .contact-mascot { display: none !important; }
   body { padding: 0; }
 }
