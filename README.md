@@ -13,7 +13,7 @@ GitHub Pages(무료 호스팅)로 배포됩니다.
 | `index.html` | 메인 페이지 — 히어로, 채널 지표 바, 주요 서비스, 전/후 사례 + 쇼츠 영상, 유튜브 작업 영상(클릭 재생), 매장·채널, 택배 안내, 오시는 길·B2B, FAQ, CTA 밴드. SEO 메타 + `DryCleaningOrLaundry`·`FAQPage` JSON-LD |
 | `css/style.css` | 디자인 시스템·레이아웃·모바일 5버튼 하단 고정 바 |
 | `js/main.js` | 모바일 메뉴, 스크롤 상태, 유튜브 클릭 재생(썸네일 → iframe), 부드러운 등장 효과 |
-| `assets/` | 로고, 대표 이미지, 매장 사진, 전/후 사진, `givenchy-shorts.mp4`(+포스터), `burberry-shorts-v4.mp4`(+포스터)·`burberry-after.jpg`, 파비콘 (모바일용 최적화) |
+| `assets/` | 로고, 대표 이미지, 매장 사진, 전/후 사진, `givenchy-shorts.mp4`(+포스터), `burberry-shorts-v4.mp4`(+포스터)·`burberry-after.jpg`, `prada-shorts-rain.mp4`(+포스터), 파비콘 (모바일용 최적화) |
 | `robots.txt`, `sitemap.xml` | 검색엔진 크롤링 안내 |
 | `404.html` | 없는 페이지 안내 |
 

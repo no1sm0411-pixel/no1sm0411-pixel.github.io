@@ -527,6 +527,7 @@ section[id], footer[id] { scroll-margin-top: calc(var(--header-h) + 12px); }
   line-height: 1.72;
   color: var(--ink-soft);
 }
+.case-head p strong { color: var(--ink); font-weight: 800; }
 .case-single { max-width: 640px; margin-inline: auto; }
 
 .compare-grid {
@@ -1056,6 +1057,17 @@ section[id], footer[id] { scroll-margin-top: calc(var(--header-h) + 12px); }
   margin-top: 8px;
   font-size: .94rem;
   line-height: 1.72;
+  color: var(--ink-soft);
+}
+.case-video-copy .case-note {
+  margin-top: 12px;
+  padding: 10px 14px;
+  border: 1px dashed var(--line-strong);
+  border-radius: 12px;
+  background: var(--accent-soft);
+  font-size: .86rem;
+  font-weight: 600;
+  line-height: 1.6;
   color: var(--ink-soft);
 }
 .case-video-actions {
