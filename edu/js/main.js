@@ -1,5 +1,5 @@
 /* (주)효돈세탁기업 — 제주영어교육도시 전용 수거·배송 페이지
-   헤더 상태 · 등장 효과 · 1탭 문자 수거 신청 폼 · 신청 내용 복사 */
+   헤더 상태 · 등장 효과 · 유튜브 클릭 재생 · 1탭 문자 수거 신청 폼 · 신청 내용 복사 */
 (function () {
   'use strict';
 
@@ -39,12 +39,45 @@
           }
         });
       },
-      { threshold: 0.1, rootMargin: '0px 0px -30px 0px' }
+      { threshold: 0.02, rootMargin: '0px 0px -20px 0px' }
     );
     revealEls.forEach(function (el) {
       io.observe(el);
     });
   }
+
+  /* ---------- 유튜브 클릭 재생 façade (클릭 전까지 iframe 0개) ---------- */
+  var ytCards = document.querySelectorAll('.yt-card');
+  Array.prototype.forEach.call(ytCards, function (card) {
+    var btn = card.querySelector('.yt-thumb');
+    if (!btn) return;
+    btn.addEventListener('click', function () {
+      if (card.classList.contains('is-playing')) return;
+      var id = card.getAttribute('data-video-id');
+      if (!id) return;
+      var title = card.getAttribute('data-title') || '유튜브 작업 영상';
+
+      var iframe = document.createElement('iframe');
+      iframe.className = 'yt-iframe';
+      iframe.src =
+        'https://www.youtube-nocookie.com/embed/' +
+        encodeURIComponent(id) +
+        '?autoplay=1&rel=0&modestbranding=1&playsinline=1';
+      iframe.title = title;
+      iframe.setAttribute(
+        'allow',
+        'accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share'
+      );
+      iframe.setAttribute('allowfullscreen', '');
+      iframe.setAttribute('loading', 'lazy');
+      iframe.setAttribute('referrerpolicy', 'strict-origin-when-cross-origin');
+
+      btn.innerHTML = '';
+      btn.appendChild(iframe);
+      card.classList.add('is-playing');
+      btn.setAttribute('aria-label', title + ' 재생 중');
+    });
+  });
 
   /* ---------- 1탭 문자 수거 신청 폼 ---------- */
   var form = document.getElementById('apply-form');
